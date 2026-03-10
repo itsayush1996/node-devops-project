@@ -1,8 +1,18 @@
 # Node DevOps Project
 
-## Run the application
+This project containerizes a Node.js application using Docker Compose with MongoDB and Redis.
 
-docker compose up --build
+## Technologies
+
+- Node.js
+- Docker
+- Docker Compose
+- MongoDB
+- Redis
+
+## Run Application
+
+docker-compose up --build
 
 ## Application URL
 
@@ -12,4 +22,4 @@ http://localhost:8090
 
 / -> Application running message
 
-/health -> Health check
+/health -> Health status
